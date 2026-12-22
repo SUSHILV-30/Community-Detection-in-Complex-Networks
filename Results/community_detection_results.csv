@@ -1,0 +1,13 @@
+Dataset,Nodes,Edges,Communities,Algorithm,NMI,ARI,Modularity
+Karate,34,78,2,CDRME,0.8372,0.8823,0.4036
+Karate,34,78,2,Louvain,0.5942,0.4905,0.4266
+Karate,34,78,2,Girvan-Newman,0.7324,0.7717,0.3477
+Dolphins,62,169,2,CDRME,0.1029,0.1123,0.3877
+Dolphins,62,169,2,Louvain,0.4413,0.2705,0.6993
+Dolphins,62,169,2,Girvan-Newman,0.3445,0.2408,0.4118
+Football,115,608,12,CDRME,0.8392,0.6127,0.4243
+Football,115,608,12,Louvain,0.9532,0.841,0.5235
+Football,115,608,12,Girvan-Newman,0.9356,0.9029,0.5027
+Polbooks,105,400,3,CDRME,0.4253,0.4392,0.3153
+Polbooks,105,400,3,Louvain,0.4454,0.3665,0.341
+Polbooks,105,400,3,Girvan-Newman,0.1911,0.102,0.0142
