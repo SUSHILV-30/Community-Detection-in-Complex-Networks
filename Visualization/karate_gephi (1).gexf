@@ -1,0 +1,1046 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <meta>
+    <creator>CDRME Case Study</creator>
+    <description>Karate Community Detection</description>
+  </meta>
+  <graph defaultedgetype="undirected">
+    <attributes class="node">
+      <attribute id="0" title="Community_ID" type="integer" />
+      <attribute id="1" title="Ground_Truth" type="integer" />
+      <attribute id="2" title="Degree" type="integer" />
+      <attribute id="3" title="Betweenness" type="float" />
+      <attribute id="4" title="Clustering_Coeff" type="float" />
+      <attribute id="5" title="CDRME_Community" type="integer" />
+      <attribute id="6" title="Louvain_Community" type="integer" />
+      <attribute id="7" title="GN_Community" type="integer" />
+      <attribute id="8" title="Dataset" type="string" />
+      <attribute id="9" title="NMI_CDRME" type="float" />
+      <attribute id="10" title="ARI_CDRME" type="float" />
+      <attribute id="11" title="Modularity_CDRME" type="float" />
+      <attribute id="12" title="NMI_Louvain" type="float" />
+      <attribute id="13" title="ARI_Louvain" type="float" />
+      <attribute id="14" title="Modularity_Louvain" type="float" />
+    </attributes>
+    <nodes>
+      <node id="0" label="N0|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="38.12" />
+        <viz:position x="844.92" y="-12.69" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="16" />
+          <attvalue for="3" value="0.437635" />
+          <attvalue for="4" value="0.150000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="1" label="N1|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="24.94" />
+        <viz:position x="932.94" y="22.39" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.053937" />
+          <attvalue for="4" value="0.333333" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="2" label="N2|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="26.82" />
+        <viz:position x="933.29" y="-27.04" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.143657" />
+          <attvalue for="4" value="0.244444" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="3" label="N3|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="19.29" />
+        <viz:position x="861.21" y="95.72" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.011909" />
+          <attvalue for="4" value="0.666667" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="4" label="N4|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="728.36" y="-151.41" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.000631" />
+          <attvalue for="4" value="0.666667" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="5" label="N5|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="-847.46" y="225.00" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.029987" />
+          <attvalue for="4" value="0.500000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="6" label="N6|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="-853.22" y="201.35" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.029987" />
+          <attvalue for="4" value="0.500000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="7" label="N7|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="935.63" y="99.18" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="8" label="N8|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="17.41" />
+        <viz:position x="973.53" y="-136.13" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.055927" />
+          <attvalue for="4" value="0.500000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="9" label="N9|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-935.73" y="-54.07" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000848" />
+          <attvalue for="4" value="0.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="10" label="N10|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="760.64" y="-225.00" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.000631" />
+          <attvalue for="4" value="0.666667" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="11" label="N11|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="9.88" />
+        <viz:position x="651.78" y="-39.40" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="0.000000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="12" label="N12|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="747.21" y="199.23" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="13" label="N13|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="17.41" />
+        <viz:position x="979.55" y="59.05" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.045863" />
+          <attvalue for="4" value="0.600000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="14" label="N14|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-887.40" y="9.48" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="15" label="N15|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-849.80" y="-27.45" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="16" label="N16|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-870.14" y="220.48" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="17" label="N17|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="886.63" y="208.50" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="18" label="N18|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-825.42" y="-29.09" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="19" label="N19|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="1067.71" y="-0.11" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.032475" />
+          <attvalue for="4" value="0.333333" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="20" label="N20|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-924.63" y="-17.51" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="21" label="N21|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="741.37" y="52.66" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1" />
+          <attvalue for="7" value="0" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="22" label="N22|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-906.02" y="-6.61" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="23" label="N23|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="17.41" />
+        <viz:position x="-881.39" y="-51.22" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.017614" />
+          <attvalue for="4" value="0.400000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="24" label="N24|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="-892.49" y="-105.02" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.002210" />
+          <attvalue for="4" value="0.333333" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="25" label="N25|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="-874.83" y="-86.44" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.003840" />
+          <attvalue for="4" value="0.333333" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="26" label="N26|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="11.76" />
+        <viz:position x="-847.33" y="8.11" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.000000" />
+          <attvalue for="4" value="1.000000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="27" label="N27|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="-897.02" y="-72.11" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.022333" />
+          <attvalue for="4" value="0.166667" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="28" label="N28|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="13.65" />
+        <viz:position x="-837.72" y="-74.96" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="0.001795" />
+          <attvalue for="4" value="0.333333" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="29" label="N29|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="-864.55" y="-11.76" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.002922" />
+          <attvalue for="4" value="0.666667" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="30" label="N30|C2">
+        <viz:color r="78" g="205" b="196" a="1.0" />
+        <viz:size value="15.53" />
+        <viz:position x="1080.23" y="-144.95" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="0.014412" />
+          <attvalue for="4" value="0.500000" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="31" label="N31|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="19.29" />
+        <viz:position x="-870.63" y="-67.02" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.138276" />
+          <attvalue for="4" value="0.200000" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="2" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="32" label="N32|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="30.59" />
+        <viz:position x="-882.49" y="-25.24" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.145247" />
+          <attvalue for="4" value="0.196970" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+      <node id="33" label="N33|C1">
+        <viz:color r="255" g="107" b="107" a="1.0" />
+        <viz:size value="40.00" />
+        <viz:position x="-876.72" y="-35.93" z="0.0" />
+        <viz:shape value="disc" />
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.304075" />
+          <attvalue for="4" value="0.110294" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="3" />
+          <attvalue for="7" value="1" />
+          <attvalue for="8" value="Karate" />
+          <attvalue for="9" value="0.4949" />
+          <attvalue for="10" value="0.5720" />
+          <attvalue for="11" value="0.3374" />
+          <attvalue for="12" value="0.5942" />
+          <attvalue for="13" value="0.4905" />
+          <attvalue for="14" value="0.4266" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="0" target="1" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="1" source="0" target="2" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="2" source="0" target="3" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="3" source="0" target="4" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="4" source="0" target="5" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="5" source="0" target="6" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="6" source="0" target="7" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="7" source="0" target="8" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="8" source="0" target="10" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="9" source="0" target="11" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="10" source="0" target="12" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="11" source="0" target="13" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="12" source="0" target="17" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="13" source="0" target="19" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="14" source="0" target="21" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="15" source="0" target="31" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="16" source="1" target="2" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="17" source="1" target="3" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="18" source="1" target="7" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="19" source="1" target="13" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="20" source="1" target="17" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="21" source="1" target="19" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="22" source="1" target="21" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="23" source="1" target="30" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="24" source="2" target="3" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="25" source="2" target="7" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="26" source="2" target="8" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="27" source="2" target="9" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="28" source="2" target="13" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="29" source="2" target="27" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="30" source="2" target="28" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="31" source="2" target="32" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="32" source="3" target="7" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="33" source="3" target="12" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="34" source="3" target="13" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="35" source="4" target="6" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="36" source="4" target="10" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="37" source="5" target="6" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="38" source="5" target="10" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="39" source="5" target="16" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="40" source="6" target="16" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="41" source="8" target="30" weight="3.0">
+        <viz:color r="78" g="205" b="196" a="0.6" />
+      </edge>
+      <edge id="42" source="8" target="32" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="43" source="8" target="33" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="44" source="9" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="45" source="13" target="33" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="46" source="14" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="47" source="14" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="48" source="15" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="49" source="15" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="50" source="18" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="51" source="18" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="52" source="19" target="33" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="53" source="20" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="54" source="20" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="55" source="22" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="56" source="22" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="57" source="23" target="25" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="58" source="23" target="27" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="59" source="23" target="29" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="60" source="23" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="61" source="23" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="62" source="24" target="25" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="63" source="24" target="27" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="64" source="24" target="31" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="65" source="25" target="31" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="66" source="26" target="29" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="67" source="26" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="68" source="27" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="69" source="28" target="31" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="70" source="28" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="71" source="29" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="72" source="29" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="73" source="30" target="32" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="74" source="30" target="33" weight="1.0">
+        <viz:color r="150" g="150" b="160" a="0.2" />
+      </edge>
+      <edge id="75" source="31" target="32" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="76" source="31" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+      <edge id="77" source="32" target="33" weight="3.0">
+        <viz:color r="255" g="107" b="107" a="0.6" />
+      </edge>
+    </edges>
+  </graph>
+</gexf>
